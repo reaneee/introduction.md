@@ -8,6 +8,6 @@ My hobbies are reading books and making snacks - such as cake, cookies, dimsum, 
 
 1 I am currently a student at SMKN I Dlanggu. previously attended SMPN 1 Dlanggu. I chose SMKN 1 Dlanggu because I was interested in my chosen specialization Software Engineering and I have learnd a great deal about the field here. Although I haven't achived any specific accolades yet, I will not give up.
 
-Back in junior high school I actively participated a project involing in volleyball competitions and even made it to the finals. Now, in vocational high school, I focus on the PMR organization while still participating in volleyball as an extracurricular activity. I also completed the creation of a website useful for the school comunity, for which I received a high grade. And I once worked on a project that involved writing code to handle data.
+Back in junior high school I actively participated a project involing in volleyball competitions and even made it to the finals. Now, in vocational high school, I focus on the PMR organization while still participating in volleyball as an extracurricular activity. I also completed the creation of a website useful for the school comunity, for which I received a high grade. And I once worked on a project that involved writing code to handle data. 
 
 My plan for the future is to become a hard worker who serves as a role model for others. With the next five years, I am to own a business that is the result of my own hard work.
